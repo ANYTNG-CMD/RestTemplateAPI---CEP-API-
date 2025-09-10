@@ -15,20 +15,7 @@ public class cepResultDTO {
 	
 public cepResultDTO () {}
 
-public cepResultDTO(String cep, String logradouro, String unidade, String bairro, String localidade, String uf,
-		String ibge, String gia, String ddd, String siafi) {
-	
-	this.cep = cep;
-	this.logradouro = logradouro;
-	this.unidade = unidade;
-	this.bairro = bairro;
-	this.localidade = localidade;
-	this.uf = uf;
-	this.ibge = ibge;
-	this.gia = gia;
-	this.ddd = ddd;
-	this.siafi = siafi;
-}
+
 
 public String getCep() {
 	return cep;
